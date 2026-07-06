@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Universidad Corporativa Phoeninca">
+<meta name="theme-color" content="#0057D9">
+<title>Universidad Corporativa Phoeninca</title>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div id="loader" role="status" aria-live="polite" aria-label="Inicializando plataforma">
+<div class="loader-content"><h2>Universidad Corporativa</h2><p>Inicializando plataforma...</p></div>
+</div>
+<aside id="sidebar" aria-label="Menú principal">
+<div class="sidebar-header">
+<img src="img/logo.png" class="logo" alt="Logo de Phoeninca">
+<h2>Phoeninca</h2><span>Universidad Corporativa</span>
+</div>
+<nav aria-label="Navegación principal"><ul>
+<li class="active" data-module="home">🏠 Dashboard</li>
+<li data-module="bienvenida">👋 Bienvenida</li>
+<li data-module="formacion">🎓 Formación</li>
+<li data-module="funciones">👥 Funciones</li>
+<li data-module="apoyo">🤝 Apoyo</li>
+<li data-module="herramientas">🛠 Herramientas</li>
+<li data-module="recursos">📚 Recursos</li>
+<li data-module="evaluacion">📝 Evaluaciones</li>
+</ul></nav>
+</aside>
+<div id="wrapper">
+<header id="header">
+<div class="left-header">
+<button id="menu-toggle" type="button" aria-label="Mostrar u ocultar menú" aria-controls="sidebar" aria-expanded="true">☰</button>
+<input id="global-search" type="search" placeholder="Buscar cursos, documentos o herramientas..." aria-label="Buscar">
+</div>
+<div class="right-header">
+<div id="hora" aria-live="polite"></div>
+<button id="notification-toggle" class="header-icon" type="button" aria-label="Notificaciones">🔔<span class="notification-dot" aria-hidden="true"></span></button>
+<div id="notification-panel" class="notification-panel" role="region" aria-label="Panel de notificaciones">
+<h3>Notificaciones</h3><hr>
+<p>• Bienvenido a la plataforma.</p>
+<p>• Tienes una evaluación pendiente.</p>
+<p>• Nuevo curso disponible.</p>
+</div>
+<button id="user-profile" class="user" type="button" aria-label="Menú de usuario">PF</button>
+<div id="user-menu" class="user-menu" role="menu" aria-label="Menú de usuario">
+<a href="#">Mi perfil</a><a href="#">Mis cursos</a><a href="#">Configuración</a><a href="#">Cerrar sesión</a>
+</div>
+<button id="dark-toggle" type="button" aria-label="Cambiar tema">🌙</button>
+</div>
+</header>
+<main id="content" role="main" aria-live="polite"><h2>Cargando módulo...</h2></main>
+<footer id="footer">© 2026 Phoeninca Formación · Universidad Corporativa · Versión 1.0 Framework</footer>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
